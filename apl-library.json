@@ -1,20 +1,20 @@
 {
-  "name": "sgqlc",
-  "package": "sgqlc",
-  "version": "1.0.0",
-  "title": "مكتبة sgqlc — مكتبة sgqlc للغة APL للغة APL",
-  "description": "مكتبة sgqlc للغة APL. كلمات عربية للغة APL تلف حزمة sgqlc.",
-  "entry": "sgqlc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sgqlc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sgqlc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sgqlc"
+ "name": "sgqlc",
+ "package": "sgqlc",
+ "version": "1.0.0",
+ "title": "مكتبة sgqlc للغة APL",
+ "description": "مكتبة sgqlc للغة APL. كلمات عربية للغة APL تلف حزمة sgqlc.",
+ "entry": "sgqlc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sgqlc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sgqlc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sgqlc"
 }
